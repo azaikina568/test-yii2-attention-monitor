@@ -1,0 +1,10 @@
+vendor
+runtime/logs/*
+runtime/cache/*
+.git
+.idea
+.vscode
+.phpunit.result.cache
+phpunit.xml
+tests
+*.log

@@ -1,0 +1,15 @@
+# IDE
+.idea
+.vscode
+
+# composer
+/vendor
+composer.phar
+
+# local config / tooling
+/phpunit.xml
+.phpunit.result.cache
+
+# OS
+.DS_Store
+Thumbs.db
